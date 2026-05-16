@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+backend/data.json
+backend/dist/
+frontend/dist/
+frontend/node_modules/
+backend/node_modules/

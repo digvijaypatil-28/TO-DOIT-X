@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-premium-dark text-white font-sans antialiased;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-premium-card backdrop-blur-md border border-white/10 rounded-3xl shadow-2xl;
+  }
+  
+  .glass-input {
+    @apply bg-white/5 border border-white/10 focus:border-premium-accent/50 focus:ring-1 focus:ring-premium-accent/50 outline-none transition-all rounded-xl px-4 py-2;
+  }
+  
+  .btn-premium {
+    @apply bg-premium-accent hover:bg-premium-accent/80 text-white font-semibold py-2 px-6 rounded-xl transition-all active:scale-95 shadow-lg shadow-premium-accent/20;
+  }
+
+  .bento-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: minmax(100px, auto);
+    gap: 1.5rem;
+  }
+}
+
+/* Animations */
+.task-appear {
+  animation: slideIn 0.5s ease-out forwards;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.glow-text {
+  text-shadow: 0 0 10px rgba(124, 58, 237, 0.5);
+}
